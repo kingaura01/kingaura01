@@ -1,16 +1,19 @@
-## Hi there 👋
+# Muhammad Suleman (Mani Mode)
 
-<!--
-**kingaura01/kingaura01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Independent Developer from Pakistan** — also known as **Mani Mode** and **Mani Developer**.
 
-Here are some ideas to get you started:
+I build web apps, WhatsApp bots, free public APIs, AI tools and browser games.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 **About me:** https://play.manimode.site/s/rana-suleman
+
+## Projects
+
+- 🎮 **MANI MINI CITY** — a free 3D open-world browser game. Play: https://play.manimode.site/
+- ⚡ **Mani Mode API** — a free, open REST API with no token: weather, downloads, SIM lookup, QR, search and more.
+- 🖥️ **Mani Mode Hosting** — free HTML hosting: paste your code and get a live website link in seconds.
+- 🤖 **ANNU-DON** — a feature-rich WhatsApp bot (Baileys) with stickers, downloaders, AI image generation and group tools.
+- 📱 **NOOR AI** — an Android AI assistant app with voice, study mode, planner and device controls.
+
+## Skills
+
+JavaScript · Node.js · HTML/CSS · WhatsApp Bots (Baileys) · REST APIs · Web Apps · Browser Games (Three.js) · AI Tools · Android WebView Apps
